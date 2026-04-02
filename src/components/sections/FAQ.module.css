@@ -1,0 +1,99 @@
+/* SECTION */
+section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #05070d, #0b0f19);
+}
+
+/* LIST */
+.list {
+  max-width: 800px;
+  margin: 50px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ITEM CARD */
+.item {
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.item:hover {
+  border-color: rgba(0, 255, 200, 0.4);
+  box-shadow: 0 10px 30px rgba(0, 255, 200, 0.15);
+}
+
+/* OPEN STATE */
+.open {
+  border-color: #00ffc8;
+  box-shadow: 0 10px 40px rgba(0, 255, 200, 0.2);
+}
+
+/* QUESTION BUTTON */
+.question {
+  width: 100%;
+  padding: 18px 20px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* QUESTION TEXT */
+.question span:first-child {
+  text-align: left;
+}
+
+/* ICON */
+.chevron {
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+/* ROTATE ICON WHEN OPEN */
+.open .chevron {
+  transform: rotate(45deg);
+}
+
+/* ANSWER CONTAINER */
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+  padding: 0 20px;
+}
+
+/* OPEN ANSWER */
+.open .answer {
+  max-height: 200px; /* adjust if needed */
+  padding: 10px 20px 20px;
+}
+
+/* ANSWER TEXT */
+.answerText {
+  color: #bbb;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .question {
+    font-size: 0.95rem;
+  }
+
+  .answerText {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,170 @@
+/* ────────── FOOTER BASE ────────── */
+.footer {
+  background: #0b1230;
+  color: #bbb;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #bbb;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #00ffc8;
+}
+
+/* ────────── CONTAINER ────────── */
+.container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ────────── BRAND ────────── */
+.brand {
+  flex: 1 1 250px;
+}
+
+.logo {
+  height: 40px;
+  margin-bottom: 0.5rem;
+}
+
+.by {
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 0.3rem;
+}
+
+.tagline {
+  font-size: 0.85rem;
+  color: #bbb;
+}
+
+/* ────────── COLUMNS ────────── */
+.column {
+  flex: 1 1 180px;
+}
+
+.heading {
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+}
+
+/* NAV LINKS */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.link:hover {
+  padding-left: 0.3rem;
+}
+
+/* SOCIAL ICONS */
+.socialIcons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.icon {
+  font-size: 1.2rem;
+  color: #bbb;
+}
+
+.icon:hover {
+  color: #00ffc8;
+}
+
+/* MAP BOX */
+.mapBox {
+  position: relative;
+  width: 100%;
+  height: 150px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.mapBox iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.mapOverlay {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background: rgba(0,0,0,0.6);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  color: #00ffc8;
+  font-weight: 600;
+}
+
+/* BOTTOM FOOTER */
+.bottom {
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.75rem;
+}
+
+.bottom a {
+  color: #bbb;
+}
+
+.bottom a:hover {
+  color: #00ffc8;
+}
+
+/* ────────── MEDIA QUERIES ────────── */
+@media (max-width: 1024px) {
+  .container {
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .column {
+    flex: 1 1 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .brand {
+    flex: unset;
+  }
+
+  .column {
+    flex: unset;
+  }
+
+  .socialIcons {
+    justify-content: center;
+  }
+
+  .mapBox {
+    height: 180px;
+  }
+}
